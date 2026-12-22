@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brew & Bean - Website Wireframe</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#fff;color:#000;padding:20px}
+  h1{font-size:28px;text-align:center;margin-bottom:8px}
+  .sub{text-align:center;color:#555;margin-bottom:30px}
+  .frame{max-width:1100px;margin:0 auto 60px;border:2px solid #000;padding:20px}
+  .frame h2{background:#000;color:#fff;padding:10px;margin:-20px -20px 20px;font-size:18px}
+  .nav{border:2px solid #000;height:60px;display:flex;justify-content:space-between;align-items:center;padding:0 16px;margin-bottom:20px}
+  .nav-links{display:flex;gap:16px}
+  .box{border:2px dashed #888;background:#EEEEEE;display:flex;align-items:center;justify-content:center;text-align:center;color:#555}
+  .hero{height:280px;font-size:22px;font-weight:bold}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin:20px 0}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+  .card{height:180px}
+  .text-block{height:120px}
+  .btn{border:2px solid #000;background:#fff;padding:12px 24px;font-weight:bold;display:inline-block;margin:10px 0}
+  .footer{border:2px solid #000;height:90px;margin-top:20px}
+  .note{background:#FFFFCC;border-left:4px solid #000;padding:10px;margin:10px 0;font-size:14px}
+  .sitemap{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px 0}
+  .sitemap div{border:2px solid #000;padding:12px 18px;background:#eee;font-weight:bold}
+  .arrow{font-size:24px}
+  .mobile-frame{max-width:390px;margin:0 auto 60px;border:2px solid #000;padding:16px}
+  .mobile-frame h2{background:#000;color:#fff;padding:10px;margin:-16px -16px 16px;font-size:16px}
+  .m-stack{display:flex;flex-direction:column;gap:16px}
+  @media(max-width:700px){.grid3,.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<h1>Website Wireframing - Brew & Bean Café</h1>
+<p class="sub">Low-Fidelity Wireframe | Grey Boxes Only | No Colours / Photos / Final Styling</p>
+
+<!-- SITEMAP -->
+<div class="frame">
+  <h2>SITEMAP - 5 Pages</h2>
+  <div class="sitemap"><div>HOME</div><span class="arrow">→</span><div>MENU</div><span class="arrow">→</span><div>ABOUT US</div><span class="arrow">→</span><div>GALLERY</div><span class="arrow">→</span><div>CONTACT</div></div>
+  <div class="note"><b>Note:</b> Home is the entry point. All pages linked from top navigation. User can reach Menu in 1 click from any page.</div>
+</div>
+
+<!-- HOME PAGE DESKTOP -->
+<div class="frame">
+  <h2>1. HOME PAGE - Desktop (1280 x 720)</h2>
+  <div class="nav"><b>[ LOGO ] Brew & Bean</b><div class="nav-links"><span>Home</span><span>Menu</span><span>About</span><span>Gallery</span><span>Contact</span></div><span>[ Button: Order Now ]</span></div>
+  <div class="box hero">[ HERO IMAGE PLACEHOLDER ]<br>Heading: Fresh Coffee, Everyday<br>Subtext + [ Button: View Menu ]</div>
+  <div class="note"><b>Purpose:</b> First impression. Hero tells visitor what the café is + one clear action - View Menu.</div>
+  <div class="grid3"><div class="box card">[ IMAGE ]<br>Best Sellers</div><div class="box card">[ IMAGE ]<br>New Arrivals</div><div class="box card">[ IMAGE ]<br>Offers</div></div>
+  <div class="note"><b>Purpose:</b> 3 cards show what to order. Order: Best sellers first, because visitors decide fastest here.</div>
+  <div class="grid2"><div class="box text-block">[ HEADING: About Us ]<br>[ Text Block: 3-4 lines about café ]<br>[ Button: Learn More ]</div><div class="box text-block">[ IMAGE PLACEHOLDER ]<br>Café Interior</div></div>
+  <div class="box" style="height:120px">[ TESTIMONIALS - 3 Customer Reviews ]</div>
+  <div class="note"><b>Purpose:</b> Social proof before footer. Builds trust.</div>
+  <div class="box footer">[ FOOTER: Address | Timings 8AM-10PM | Phone | Social Icons ]</div>
+</div>
+
+<!-- INNER PAGE 1: MENU -->
+<div class="frame">
+  <h2>2. INNER PAGE - MENU</h2>
+  <div class="nav"><b>[ LOGO ]</b><div class="nav-links"><span>Home</span><span>Menu</span><span>About</span><span>Contact</span></div><span>[ Order Now ]</span></div>
+  <div class="box" style="height:100px">[ HEADING: Our Menu ]<br>[ Filter Buttons: All | Coffee | Snacks | Cold Drinks ]</div>
+  <div class="grid3"><div class="box card">[ IMAGE ]<br>Cappuccino - ₹120<br>[ Button: Add ]</div><div class="box card">[ IMAGE ]<br>Cold Coffee - ₹150<br>[ Button: Add ]</div><div class="box card">[ IMAGE ]<br>Veg Sandwich - ₹99<br>[ Button: Add ]</div></div>
+  <div class="grid3"><div class="box card">[ IMAGE ]<br>Filter Coffee - ₹50</div><div class="box card">[ IMAGE ]<br>Brownie - ₹80</div><div class="box card">[ IMAGE ]<br>Masala Tea - ₹40</div></div>
+  <div class="note"><b>Purpose:</b> Price + photo + Add button in one card. Filter at top so user finds item in 2 clicks. Order of content: Popular items first.</div>
+  <div class="box footer">[ FOOTER ]</div>
+</div>
+
+<!-- INNER PAGE 2: CONTACT -->
+<div class="frame">
+  <h2>3. INNER PAGE - CONTACT / VISIT US</h2>
+  <div class="nav"><b>[ LOGO ]</b><div class="nav-links"><span>Home</span><span>Menu</span><span>About</span><span>Contact</span></div></div>
+  <div class="grid2">
+    <div><div class="box" style="height:200px">[ FORM ]<br>Name | Phone | Message<br>[ Button: Send Message ]</div><div class="note"><b>Purpose:</b> Form on left - visitor can contact without scrolling.</div></div>
+    <div><div class="box" style="height:200px">[ MAP PLACEHOLDER ]<br>Ambasamudram, Tamil Nadu</div><div class="note"><b>Purpose:</b> Map on right - location + timings + phone. Visitor finds how to reach in 1 glance.</div></div>
+  </div>
+  <div class="box footer">[ FOOTER ]</div>
+</div>
+
+<!-- MOBILE HOME -->
+<div class="mobile-frame">
+  <h2>4. HOME PAGE - Mobile (390 x 844) - REARRANGED, NOT SHRUNK</h2>
+  <div class="nav" style="height:50px"><b>[ LOGO ]</b><span>[ ☰ Menu ]</span></div>
+  <div class="m-stack">
+    <div class="box hero" style="height:200px">[ HERO IMAGE ]<br>Fresh Coffee<br>[ Button: View Menu ]</div>
+    <div class="note"><b>Note:</b> On mobile, nav becomes hamburger. Hero is stacked vertically.</div>
+    <div class="box card" style="height:140px">[ Best Sellers ]</div>
+    <div class="box card" style="height:140px">[ New Arrivals ]</div>
+    <div class="box card" style="height:140px">[ Offers ]</div>
+    <div class="note"><b>Note:</b> Desktop 3-column grid becomes 1-column vertical stack for thumb scrolling.</div>
+    <div class="box text-block">[ About Us Text ]</div>
+    <div class="box" style="height:100px">[ Button: Order Now - Full Width ]</div>
+    <div class="box footer">[ FOOTER - Stacked ]</div>
+  </div>
+</div>
+
+<p class="sub">Checklist: ✓ No colours / photos ✓ Mobile rearranged ✓ Every section has a note on purpose</p>
+</body>
+</html>
